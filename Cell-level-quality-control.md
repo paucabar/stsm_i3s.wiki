@@ -16,7 +16,7 @@
 
 **Usage**
 
-1. Start the _Merge outlines_ (Plugins>NeuroMol Lab>CellProfiler Visualization>Merge outlines)
+1. Start the _Merge outlines_ (Plugins>NeuroMol Lab>InCell Visualization>Merge outlines)
 2. A dialog window is to pop-up
 3. Browse the **directory** containing the original image dataset (raw data)
 4. Browse the **directory** containing the outlines images (please note that the fields-of-view on both folders must be exactly the same for the macro to work)
@@ -24,7 +24,7 @@
 6. _OK_
 7. A stack of the merged images will be dislayed (see Figure 2)
 
-![B - 04](https://user-images.githubusercontent.com/39589980/64271435-9c13aa80-cf3d-11e9-9eaa-b585c6abb7b8.png)
+![B - 04](https://user-images.githubusercontent.com/39589980/64272692-2bba5880-cf40-11e9-8855-55e5ac120f8e.png)
 
 **Figure 2.** Merge of a raw DAPI image with its corresponding outlines. The data displayed corresponds to the solidity of the nuclei, used as one of the measurements to filter cell-pairs and clumped cells. In the image, some cells have been filtered according to this and other measurements.
 
