@@ -19,5 +19,16 @@
 1. Start the _Merge outlines_ (Plugins>NeuroMol Lab>CellProfiler Visualization>Merge outlines)
 2. A dialog window is to pop-up
 3. Browse the **directory** containing the original image dataset (raw data)
-4. Browse the **directory** containing the outlines images (please note that the fields-of-view on both folders must be exactly the same for the macro to work).
-5. _OK_
+4. Browse the **directory** containing the outlines images (please note that the fields-of-view on both folders must be exactly the same for the macro to work)
+5. Select a well
+6. _OK_
+7. A stack of the merged images will be dislayed (see Figure 2)
+
+![B - 04](https://user-images.githubusercontent.com/39589980/64271435-9c13aa80-cf3d-11e9-9eaa-b585c6abb7b8.png)
+
+**Figure 2.** Merge of a raw DAPI image with its corresponding outlines. The data displayed corresponds to the solidity of the nuclei, used as one of the measurements to filter cell-pairs and clumped cells. In the image, some cells have been filtered according to this and other measurements.
+
+# **References**
+1. Schneider CA, Rasband WS, Eliceiri KW (2012). [NIH Image to ImageJ: 25 years of image analysis](https://www.nature.com/articles/nmeth.2089). Nat Methods. 9(7): 671-675.
+2. Rueden CT, Schindelin J, Hiner MC, DeZonia BE, Walter AE, Arena ET, Eliceiri KW (2017). [ImageJ2: ImageJ for the next generation of scientific image data](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1934-z). BMC Bioinformatics. doi: 10.1186/s12859-017-1934-z.
+3. Schindelin J, Arganda-Carreras I, Frise E, Kaynig V, Longair M, Pietzsch T, Preibisch S, Rueden C, Saalfeld S, Schmid B, Tinevez JY, White DJ, Hartenstein V, Eliceiri K, Tomancak P, Cardona A.(2012). [Fiji: an open-source platform for biological-image analysis](https://www.nature.com/articles/nmeth.2019). Nat Methods. doi: 10.1038/nmeth.2019.
