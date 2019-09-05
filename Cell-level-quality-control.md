@@ -1,12 +1,20 @@
 # **CellProfiler: display segmentation outlines and data on images**
 
-[CellProfiler](https://cellprofiler.org/) [1] offers 
+[CellProfiler](https://cellprofiler.org/) [1] includes modules to generate images displaying segmentation outlines and data over images, which is quite useful to inspect the segmentation output. 
 
-![image](https://user-images.githubusercontent.com/39589980/64337147-11838780-cfdf-11e9-82d3-da5f09e6295c.png) 
+**OverlayOutlines module**
+
+This CellProfiler module displays the outlines of objects over an image. It is also possible to place the outlines on a blank image (with black background). This option may be more practical to check the outlines over a series of images (e.g., different channels of the same field-of-view). Displaying the outlines of nuclei and cells (see Figure 1) is an interesting option to visualize the objects over the raw data and check the accuracy of the segmentation.
+
+![image](https://user-images.githubusercontent.com/39589980/64356761-b1eba300-d003-11e9-8070-46f2fd2267d9.png)
+
+**Figure 1.** _OverlayOutlines_ module. Settings to display the outlines of the nuclei and the cells (FilteredNuc and FilteredCells objects in the pipeline, respectively) over a black background image (**left**). Example of output image (**right**).
+
+**DisplayDataOnImage module**
 
 ![image](https://user-images.githubusercontent.com/39589980/64337316-632c1200-cfdf-11e9-9e4d-a8c5fa1ab117.png)
 
-# **Fiji: merge outlines**
+# **Fiji: merge outlines and raw data**
 
 **Installation**
 
