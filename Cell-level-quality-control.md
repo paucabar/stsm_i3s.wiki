@@ -1,8 +1,16 @@
-# **Fiji macro: merge outlines**
+# **CellProfiler: display segmentation outlines and data on images**
+
+[CellProfiler](https://cellprofiler.org/) [1] offers 
+
+![image](https://user-images.githubusercontent.com/39589980/64337147-11838780-cfdf-11e9-82d3-da5f09e6295c.png) 
+
+![image](https://user-images.githubusercontent.com/39589980/64337316-632c1200-cfdf-11e9-9e4d-a8c5fa1ab117.png)
+
+# **Fiji: merge outlines**
 
 **Installation**
 
-1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
+1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [2-4]
 2. Start the ImageJ Updater [Help>Update...]
 3. Click on _Manage update sites_
 4. Click on _Add update site_ (see Figure 1)
@@ -28,7 +36,11 @@
 
 **Figure 2.** Merge of a raw DAPI image with its corresponding outlines. The data displayed corresponds to the solidity of the nuclei, used as one of the measurements to filter cell-pairs and clumped cells. In the image, some cells have been filtered according to this and other measurements.
 
+# **CellProfiler: filter objects**
+
+
 # **References**
-1. Schneider CA, Rasband WS, Eliceiri KW (2012). [NIH Image to ImageJ: 25 years of image analysis](https://www.nature.com/articles/nmeth.2089). Nat Methods. 9(7): 671-675.
-2. Rueden CT, Schindelin J, Hiner MC, DeZonia BE, Walter AE, Arena ET, Eliceiri KW (2017). [ImageJ2: ImageJ for the next generation of scientific image data](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1934-z). BMC Bioinformatics. doi: 10.1186/s12859-017-1934-z.
-3. Schindelin J, Arganda-Carreras I, Frise E, Kaynig V, Longair M, Pietzsch T, Preibisch S, Rueden C, Saalfeld S, Schmid B, Tinevez JY, White DJ, Hartenstein V, Eliceiri K, Tomancak P, Cardona A.(2012). [Fiji: an open-source platform for biological-image analysis](https://www.nature.com/articles/nmeth.2019). Nat Methods. doi: 10.1038/nmeth.2019.
+1. Carpenter AE, Jones TR, Lamprecht MR, Clarke C, Kang IH, Friman O, Guertin DA, Chang JH, Lindquist RA, Moffat J, Golland P, Sabatini DM (2006). CellProfiler: image analysis software for identifying and quantifying cell phenotypes. Genome Biology. 7:R100.
+2. Schneider CA, Rasband WS, Eliceiri KW (2012). [NIH Image to ImageJ: 25 years of image analysis](https://www.nature.com/articles/nmeth.2089). Nat Methods. 9(7): 671-675.
+3. Rueden CT, Schindelin J, Hiner MC, DeZonia BE, Walter AE, Arena ET, Eliceiri KW (2017). [ImageJ2: ImageJ for the next generation of scientific image data](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1934-z). BMC Bioinformatics. doi: 10.1186/s12859-017-1934-z.
+4. Schindelin J, Arganda-Carreras I, Frise E, Kaynig V, Longair M, Pietzsch T, Preibisch S, Rueden C, Saalfeld S, Schmid B, Tinevez JY, White DJ, Hartenstein V, Eliceiri K, Tomancak P, Cardona A.(2012). [Fiji: an open-source platform for biological-image analysis](https://www.nature.com/articles/nmeth.2019). Nat Methods. doi: 10.1038/nmeth.2019.
