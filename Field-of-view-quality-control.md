@@ -1,0 +1,1 @@
+[Using machine learning to perform image quality control: A computer exercise using CellProfiler & CellProfiler Analyst software](https://github.com/CellProfiler/tutorials/tree/master/QualityControl)
